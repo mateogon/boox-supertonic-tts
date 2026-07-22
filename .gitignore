@@ -1,0 +1,13 @@
+.DS_Store
+.gradle/
+.idea/
+local.properties
+build/
+**/build/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.log
+artifacts/
+vendor-cache/

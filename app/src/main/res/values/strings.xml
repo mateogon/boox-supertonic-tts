@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BOOX Supertonic TTS</string>
+    <string name="service_status_title">BOOX Supertonic TTS</string>
+    <string name="service_status_body">Local engine settings for NeoReader. Changes apply to new requests.</string>
+    <string name="sample_text_spanish">Este es el motor BOOX Supertonic TTS.</string>
+    <string name="sample_text_english">This is the BOOX Supertonic TTS engine.</string>
+
+    <string name="model_label">Installed model (read-only)</string>
+    <string name="voice_id_label">Voice (ID)</string>
+    <string name="voice_id_hint">7</string>
+    <string name="speed_label">Speed (0.5–2.0)</string>
+    <string name="speed_hint">1.0</string>
+    <string name="language_mode_label">Language</string>
+    <string-array name="language_mode_labels">
+        <item>Follow requested language</item>
+        <item>Spanish</item>
+        <item>English</item>
+    </string-array>
+
+    <string name="pause_section_title">Final pauses (milliseconds)</string>
+    <string name="comma_pause_label">Comma</string>
+    <string name="colon_semicolon_pause_label">Colon and semicolon</string>
+    <string name="period_pause_label">Period and ellipsis</string>
+    <string name="question_exclamation_pause_label">Question and exclamation</string>
+    <string name="fallback_pause_label">No recognized punctuation</string>
+
+    <string name="diagnostic_level_label">Diagnostics</string>
+    <string-array name="diagnostic_level_labels">
+        <item>Off</item>
+        <item>Standard (no text)</item>
+    </string-array>
+
+    <string name="capture_section_title">Temporary diagnostic capture</string>
+    <string name="capture_explanation">When enabled, the engine stores received text, native units, timings, and generated PCM for five minutes. Files remain in the app’s private external directory. Do not leave capture enabled during normal reading.</string>
+    <string name="capture_inactive">Capture inactive.</string>
+    <string name="capture_active">Capture active: %1$d s remaining. Session: %2$s</string>
+    <string name="capture_start_failed">Could not start the capture.</string>
+    <string name="start_capture_button">Start 5-minute capture</string>
+    <string name="stop_capture_button">Stop capture</string>
+
+    <string name="save_button">Save</string>
+    <string name="restore_defaults_button">Restore defaults</string>
+    <string name="test_voice_button">Test voice</string>
+    <string name="settings_ready">Settings loaded.</string>
+    <string name="settings_saved">Settings saved.</string>
+    <string name="settings_defaults_restored">Defaults restored.</string>
+    <string name="settings_save_failed">Could not save. Changes were not applied.</string>
+    <string name="settings_invalid">Review the marked fields. No changes were saved.</string>
+    <string name="error_non_negative_integer">Enter an integer greater than or equal to zero.</string>
+    <string name="error_speed_range">Enter a speed between 0.5 and 2.0.</string>
+    <string name="error_pause_range">Enter a value between 0 and 2000 ms.</string>
+
+    <string name="preview_initializing">Settings saved. Initializing preview…</string>
+    <string name="preview_speaking">Playing public sample…</string>
+    <string name="preview_completed">Preview completed.</string>
+    <string name="preview_init_failed">Could not initialize BOOX Supertonic TTS.</string>
+    <string name="preview_language_failed">The engine did not accept the selected language.</string>
+    <string name="preview_start_failed">Android rejected the preview request.</string>
+    <string name="preview_failed">Voice preview failed.</string>
+</resources>

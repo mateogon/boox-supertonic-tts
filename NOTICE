@@ -1,0 +1,11 @@
+BOOX Supertonic TTS
+Copyright 2026 Mateo Gonzalez Arrigorriaga
+
+This product includes software derived from sherpa-onnx, licensed under the
+Apache License 2.0, and distributes ONNX Runtime and Supertonic components under
+their respective MIT licenses. Full provenance and links are recorded in
+THIRD_PARTY_LICENSES.md.
+
+BOOX and NeoReader are trademarks or product names of their respective owners.
+This independent project is not affiliated with or endorsed by ONYX/BOOX,
+Supertone, k2-fsa, or Microsoft.

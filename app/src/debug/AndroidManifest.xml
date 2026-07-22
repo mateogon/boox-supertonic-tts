@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      The instrumented A/B gate explicitly instantiates the accepted engine.
+      Android 11+ otherwise hides that package and TextToSpeech silently falls
+      back to Google TTS, producing a false parity failure. Keep this query in
+      debug builds only; the release engine has no dependency on the baseline.
+    -->
+    <queries>
+        <package android:name="com.k2fsa.sherpa.onnx.tts.engine" />
+    </queries>
+
+</manifest>

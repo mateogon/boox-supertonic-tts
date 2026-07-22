@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/service_status_title"
+            android:textColor="@android:color/black"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/service_status_body"
+            android:textColor="@android:color/black"
+            android:textSize="16sp" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/model_label" />
+
+        <TextView
+            android:id="@+id/model_value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#EEEEEE"
+            android:padding="12dp"
+            android:textColor="@android:color/black"
+            android:textIsSelectable="true"
+            android:textSize="15sp" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/voice_id_label" />
+
+        <EditText
+            android:id="@+id/voice_id_field"
+            style="@style/SettingsInput"
+            android:hint="@string/voice_id_hint"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/speed_label" />
+
+        <EditText
+            android:id="@+id/speed_field"
+            style="@style/SettingsInput"
+            android:hint="@string/speed_hint"
+            android:inputType="numberDecimal" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/language_mode_label" />
+
+        <Spinner
+            android:id="@+id/language_mode_field"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:entries="@array/language_mode_labels"
+            android:spinnerMode="dialog" />
+
+        <TextView
+            style="@style/SettingsSection"
+            android:text="@string/pause_section_title" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/comma_pause_label" />
+
+        <EditText
+            android:id="@+id/comma_pause_field"
+            style="@style/SettingsInput"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/colon_semicolon_pause_label" />
+
+        <EditText
+            android:id="@+id/colon_semicolon_pause_field"
+            style="@style/SettingsInput"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/period_pause_label" />
+
+        <EditText
+            android:id="@+id/period_pause_field"
+            style="@style/SettingsInput"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/question_exclamation_pause_label" />
+
+        <EditText
+            android:id="@+id/question_exclamation_pause_field"
+            style="@style/SettingsInput"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/fallback_pause_label" />
+
+        <EditText
+            android:id="@+id/fallback_pause_field"
+            style="@style/SettingsInput"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/SettingsLabel"
+            android:text="@string/diagnostic_level_label" />
+
+        <Spinner
+            android:id="@+id/diagnostic_level_field"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:entries="@array/diagnostic_level_labels"
+            android:spinnerMode="dialog" />
+
+        <TextView
+            style="@style/SettingsSection"
+            android:text="@string/capture_section_title" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/capture_explanation"
+            android:textColor="@android:color/black"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/capture_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/capture_inactive"
+            android:textColor="@android:color/black"
+            android:textIsSelectable="true"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/start_capture_button"
+            style="@style/SettingsButton"
+            android:text="@string/start_capture_button" />
+
+        <Button
+            android:id="@+id/stop_capture_button"
+            style="@style/SettingsButton"
+            android:text="@string/stop_capture_button" />
+
+        <Button
+            android:id="@+id/save_button"
+            style="@style/SettingsButton"
+            android:layout_marginTop="24dp"
+            android:text="@string/save_button" />
+
+        <Button
+            android:id="@+id/restore_defaults_button"
+            style="@style/SettingsButton"
+            android:text="@string/restore_defaults_button" />
+
+        <Button
+            android:id="@+id/test_voice_button"
+            style="@style/SettingsButton"
+            android:text="@string/test_voice_button" />
+
+        <TextView
+            android:id="@+id/settings_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:accessibilityLiveRegion="polite"
+            android:minHeight="48dp"
+            android:text="@string/settings_ready"
+            android:textColor="@android:color/black"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>

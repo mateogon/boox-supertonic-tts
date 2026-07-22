@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "name": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11",
+  "purpose": "Multilingual arm64-v8a Android TTS assets for BOOX Supertonic TTS",
+  "languages": ["en", "es", "ar", "bg", "cs", "da", "de", "el", "et", "fi", "fr", "hi", "hr", "hu", "id", "it", "ja", "ko", "lt", "lv", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "tr", "uk", "vi"],
+  "sample_rate_hz": 44100,
+  "upstream_source": {
+    "repository": "https://github.com/k2-fsa/sherpa-onnx",
+    "tag": "v1.13.4",
+    "commit": "142807252687d81b40d6315f23470a1512a00de3",
+    "android_project": "android/SherpaOnnxTtsEngine"
+  },
+  "source_apk": {
+    "filename": "sherpa-onnx-1.13.4-arm64-v8a-spa-tts-engine-sherpa-onnx-supertonic-3-tts-int8-2026-05-11.apk",
+    "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-apk/resolve/main/tts-engine-new/1.13.4/sherpa-onnx-1.13.4-arm64-v8a-spa-tts-engine-sherpa-onnx-supertonic-3-tts-int8-2026-05-11.apk",
+    "size_bytes": 141933562,
+    "sha256": "abca725448addf96deeb2a3fb60648375ee572c9a067e6bc8c58a82c2969891e"
+  },
+  "generated_output": {
+    "default_root": "vendor-cache/bootstrap",
+    "jni_libs_root": "vendor-cache/bootstrap/jniLibs",
+    "assets_root": "vendor-cache/bootstrap/assets"
+  },
+  "entries": [
+    {
+      "source": "lib/arm64-v8a/libonnxruntime.so",
+      "destination": "jniLibs/arm64-v8a/libonnxruntime.so",
+      "size_bytes": 21688920,
+      "sha256": "994848008526a934dfb579ac773b00e5867929234852b061005d45aacaee9533"
+    },
+    {
+      "source": "lib/arm64-v8a/libsherpa-onnx-jni.so",
+      "destination": "jniLibs/arm64-v8a/libsherpa-onnx-jni.so",
+      "size_bytes": 4710728,
+      "sha256": "a79ff75fbe1c3813cc239037b458a7828298a90a5b77f5314056508eefdf72bc"
+    },
+    {
+      "source": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/LICENSE",
+      "destination": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/LICENSE",
+      "size_bytes": 1070,
+      "sha256": "0dfe0d0ba84416fe3879d9a34f4909d8d0137c78d1e95834177b0414ac096fa2"
+    },
+    {
+      "source": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/README.md",
+      "destination": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/README.md",
+      "size_bytes": 19518,
+      "sha256": "a96c347945f7c8bc1673bea3525b1ac8d36fdde556e1e0a6a186052429caf863"
+    },
+    {
+      "source": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/duration_predictor.int8.onnx",
+      "destination": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/duration_predictor.int8.onnx",
+      "size_bytes": 3700147,
+      "sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db"
+    },
+    {
+      "source": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/text_encoder.int8.onnx",
+      "destination": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/text_encoder.int8.onnx",
+      "size_bytes": 36416150,
+      "sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff"
+    },
+    {
+      "source": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/tts.json",
+      "destination": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/tts.json",
+      "size_bytes": 8253,
+      "sha256": "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09"
+    },
+    {
+      "source": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/unicode_indexer.bin",
+      "destination": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/unicode_indexer.bin",
+      "size_bytes": 262144,
+      "sha256": "8402ca48e5189a8950138580b0fff64db6f072f24ac07cd54ba8b2fbb9883b30"
+    },
+    {
+      "source": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vector_estimator.int8.onnx",
+      "destination": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vector_estimator.int8.onnx",
+      "size_bytes": 78400833,
+      "sha256": "20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd"
+    },
+    {
+      "source": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vocoder.int8.onnx",
+      "destination": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vocoder.int8.onnx",
+      "size_bytes": 25991073,
+      "sha256": "e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152"
+    },
+    {
+      "source": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/voice.bin",
+      "destination": "assets/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/voice.bin",
+      "size_bytes": 517168,
+      "sha256": "67d5209b0ee8ce6c74105ffbe12fe6a7628aea3b4ba2fcb308a4a67938a93ce8"
+    }
+  ]
+}
