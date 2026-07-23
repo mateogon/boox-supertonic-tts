@@ -20,3 +20,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "BooxSupertonicTts"
 include(":app")
+include(":display-test")

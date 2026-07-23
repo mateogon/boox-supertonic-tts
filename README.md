@@ -35,6 +35,8 @@ arm64 Android engine and adapts its delivery behavior for BOOX reading.
   verification.
 - No model weights, native binaries, signing keys, or device data committed to
   Git.
+- An independent display-uniformity test APK for separating panel, refresh,
+  grayscale, and highlight-compositing artifacts.
 
 ## Status
 
@@ -106,6 +108,7 @@ app/build/outputs/apk/debug/app-debug.apk
 - [Device setup and rollback](docs/DEVICE_SETUP.md)
 - [Known limitations](docs/KNOWN_LIMITATIONS.md)
 - [Validation](docs/VALIDATION.md)
+- [Display uniformity test](docs/DISPLAY_UNIFORMITY_TEST.md)
 - [Third-party software and model notices](THIRD_PARTY_LICENSES.md)
 - [Contributing](CONTRIBUTING.md)
 

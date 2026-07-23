@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prueba de pantalla BOOX</string>
+    <string name="intro_title">Prueba de uniformidad de pantalla BOOX</string>
+    <string name="intro_body">Configura esta app en modo HD. Desactiva Alto contraste y deja Filtro de colores claros en 0. Haz un Refresco completo manual en cada patrón. Toca la mitad izquierda o derecha para moverte. También sirven las teclas de volumen. Toma una foto externa: una captura de Android no puede mostrar un defecto físico del panel.</string>
+    <string name="navigation_hint">Derecha: siguiente · Izquierda: anterior · Atrás: salir</string>
+    <string-array name="pattern_names">
+        <item>Instrucciones</item>
+        <item>Base blanca</item>
+        <item>Verde highlight claro · #DCECCB</item>
+        <item>Verde highlight medio · #C5DFA8</item>
+        <item>Gris claro · #E3E3E3</item>
+        <item>Gris medio · #CCCCCC</item>
+        <item>Barras de luminosidad verdes</item>
+        <item>Barras de grises</item>
+        <item>Verde 40% alpha vs RGB plano</item>
+        <item>Preparación de ghosting · negro/blanco</item>
+        <item>Gris tras ghosting · #CCCCCC</item>
+        <item>Base negra</item>
+    </string-array>
+    <string name="alpha_left">ALPHA SOBRE BLANCO</string>
+    <string name="alpha_right">COLOR PLANO EQUIVALENTE</string>
+</resources>

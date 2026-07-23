@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BOOX Display Test</string>
+    <string name="intro_title">BOOX display uniformity test</string>
+    <string name="intro_body">Set this app to HD mode. Disable High Contrast and set Light Color Filter to 0. Use a manual Full Refresh on every pattern. Tap the left or right half to move. Volume keys also move. Take an external photo; an Android screenshot cannot capture a physical panel defect.</string>
+    <string name="navigation_hint">Tap right: next · Tap left: previous · Back: exit</string>
+    <string-array name="pattern_names">
+        <item>Instructions</item>
+        <item>White baseline</item>
+        <item>Light highlight green · #DCECCB</item>
+        <item>Medium highlight green · #C5DFA8</item>
+        <item>Light gray · #E3E3E3</item>
+        <item>Medium gray · #CCCCCC</item>
+        <item>Green luminance bars</item>
+        <item>Grayscale bars</item>
+        <item>40% green alpha vs flat RGB</item>
+        <item>Ghosting primer · black/white</item>
+        <item>Post-ghosting gray · #CCCCCC</item>
+        <item>Black baseline</item>
+    </string-array>
+    <string name="alpha_left">ALPHA OVER WHITE</string>
+    <string name="alpha_right">FLAT MATCH</string>
+</resources>
